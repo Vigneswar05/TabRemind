@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Vigneswar05/TabRemind.git/static/css/main.1081b4a9.css",
+    "main.js": "/Vigneswar05/TabRemind.git/static/js/main.4501c4b6.js",
+    "index.html": "/Vigneswar05/TabRemind.git/index.html",
+    "main.1081b4a9.css.map": "/Vigneswar05/TabRemind.git/static/css/main.1081b4a9.css.map",
+    "main.4501c4b6.js.map": "/Vigneswar05/TabRemind.git/static/js/main.4501c4b6.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1081b4a9.css",
+    "static/js/main.4501c4b6.js"
+  ]
+}
